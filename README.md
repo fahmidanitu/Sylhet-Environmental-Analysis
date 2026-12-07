@@ -36,8 +36,5 @@ The study investigates monthly and seasonal variations and explores relationship
 5. Model Evaluation
 6. Results and Discussion
 
-## Project Status
-Currently in the Data Collection Phase.
 
-## Team
-Research Project Team
+
